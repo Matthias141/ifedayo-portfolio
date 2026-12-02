@@ -1,0 +1,17 @@
+# Ifedayo Idowu
+
+> Ifedayo Idowu is a DevOps engineer, web developer, and founder of DAYO. His public work includes an AWS CI/CD pipeline and live web projects. DAYO focuses on missed-lead follow-up for realtors and small businesses.
+
+## Portfolio and projects
+
+- [Personal portfolio](https://ifedayo-idowu.pages.dev/): Web design services, selected projects, and contact information.
+- [AWS CI/CD pipeline](https://github.com/Matthias141/my-cicd-project): Public implementation of a multi-environment pipeline using AWS Lambda, Terraform, and GitHub Actions.
+- [Interactive projects portfolio](https://website-projects-omega.vercel.app/): Live web design and engineering portfolio.
+- [Ifedayo Tech Academy](https://ifedayo-tech-academy.vercel.app/): Live example of an education website about DevOps.
+- [DAYO](https://ifedayo-idowu.pages.dev/#dayo): Revenue recovery focused on helping realtors and small businesses follow up with missed leads.
+
+## Profiles
+
+- [GitHub](https://github.com/Matthias141)
+- [LinkedIn](https://www.linkedin.com/in/ifedayo-idowu-a18056149)
+- [X](https://x.com/Raw_Chrome)
